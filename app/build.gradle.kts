@@ -28,8 +28,8 @@ android {
     defaultConfig {
         minSdk = 24
         targetSdk = 36
-        versionCode = 10_04_01
-        versionName = "1.4.1"
+        versionCode = 10_04_02
+        versionName = "1.4.2"
         applicationId = "com.aliucore.manager"
 
         vectorDrawables {
