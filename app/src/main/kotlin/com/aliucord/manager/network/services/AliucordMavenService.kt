@@ -10,7 +10,7 @@ import io.ktor.http.*
 class AliucordMavenService(private val http: HttpService) {
     suspend fun getAliuhookVersion(force: Boolean = false): ApiResponse<SemVer> {
         val metadataResponse = http.request<String> {
-            url("${BuildConfig.MAVEN_URL}/com/aliucord/Aliuhook/maven-metadata.xml")
+            url("${BuildConfig.MAVEN_SNAPSHOTS_URL}/io/github/canny1913/Aliuhook/maven-metadata.xml")
 
             if (!force) {
                 cacheControl(CacheControl.MaxAge(maxAgeSeconds = 60 * 30)) // 30 min
@@ -31,5 +31,5 @@ class AliucordMavenService(private val http: HttpService) {
     }
 
     fun getAliuhookUrl(version: SemVer): String =
-        "${BuildConfig.MAVEN_URL}/com/aliucord/Aliuhook/$version/Aliuhook-$version.aar"
+        "${BuildConfig.MAVEN_SNAPSHOTS_URL}/io/github/canny1913/Aliuhook/$version/Aliuhook-$version.aar"
 }

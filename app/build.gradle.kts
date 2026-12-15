@@ -41,6 +41,7 @@ android {
 
         buildConfigField("String", "BACKEND_URL", "\"https://aliucord.com\"")
         buildConfigField("String", "MAVEN_URL", "\"https://maven.aliucord.com/releases\"")
+        buildConfigField("String", "MAVEN_SNAPSHOTS_URL", "\"https://maven.aliucord.com/snapshots\"")
 
         buildConfigField("Boolean", "RELEASE", isRelease.toString())
         buildConfigField("String", "GIT_BRANCH", "\"$gitCurrentBranch\"")
